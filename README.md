@@ -1,9 +1,4 @@
-<p><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img src="assets/banner-light.svg" width="100%" alt="Truong Sy Nam, full-stack developer, web apps and Telegram bots">
-</picture></p>
-
-I'm a developer based in Vietnam. I build web apps and Telegram bots and take them all the way to production: interface, database, payments, tests and deployment. Right now I'm working on **MediaRemover**, a content removal service, and **CheckUIDs**, a link monitoring service.
+I'm **Truong Sy Nam**, a full-stack developer based in Vietnam. I build web apps and Telegram bots and take them all the way to production: interface, database, payments, tests and deployment. Right now I'm working on **MediaRemover**, a content removal service, and **CheckUIDs**, a link monitoring service.
 
 ## Selected work
 

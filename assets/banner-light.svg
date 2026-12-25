@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img" aria-label="Truong Sy Nam, full-stack developer, web apps and Telegram bots">
+<rect x="1" y="1" width="1198" height="298" rx="14" fill="#faf7fd" stroke="#e6daf0" stroke-width="2"/>
+<rect x="940" y="60" width="32" height="32" rx="4" fill="#efe6f7"/>
+<rect x="976" y="60" width="32" height="32" rx="4" fill="#b16fdc"/>
+<rect x="1012" y="60" width="32" height="32" rx="4" fill="#b16fdc"/>
+<rect x="1048" y="60" width="32" height="32" rx="4" fill="#b16fdc"/>
+<rect x="1084" y="60" width="32" height="32" rx="4" fill="#efe6f7"/>
+<rect x="940" y="96" width="32" height="32" rx="4" fill="#b16fdc"/>
+<rect x="976" y="96" width="32" height="32" rx="4" fill="#b16fdc"/>
+<rect x="1012" y="96" width="32" height="32" rx="4" fill="#b16fdc"/>
+<rect x="1048" y="96" width="32" height="32" rx="4" fill="#b16fdc"/>
+<rect x="1084" y="96" width="32" height="32" rx="4" fill="#b16fdc"/>
+<rect x="940" y="132" width="32" height="32" rx="4" fill="#efe6f7"/>
+<rect x="976" y="132" width="32" height="32" rx="4" fill="#efe6f7"/>
+<rect x="1012" y="132" width="32" height="32" rx="4" fill="#b16fdc"/>
+<rect x="1048" y="132" width="32" height="32" rx="4" fill="#efe6f7"/>
+<rect x="1084" y="132" width="32" height="32" rx="4" fill="#efe6f7"/>
+<rect x="940" y="168" width="32" height="32" rx="4" fill="#efe6f7"/>
+<rect x="976" y="168" width="32" height="32" rx="4" fill="#b16fdc"/>
+<rect x="1012" y="168" width="32" height="32" rx="4" fill="#efe6f7"/>
+<rect x="1048" y="168" width="32" height="32" rx="4" fill="#b16fdc"/>
+<rect x="1084" y="168" width="32" height="32" rx="4" fill="#efe6f7"/>
+<rect x="940" y="204" width="32" height="32" rx="4" fill="#b16fdc"/>
+<rect x="976" y="204" width="32" height="32" rx="4" fill="#b16fdc"/>
+<rect x="1012" y="204" width="32" height="32" rx="4" fill="#efe6f7"/>
+<rect x="1048" y="204" width="32" height="32" rx="4" fill="#b16fdc"/>
+<rect x="1084" y="204" width="32" height="32" rx="4" fill="#b16fdc"/>
+<text x="64" y="146" font-family="Segoe UI,-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" font-size="76" font-weight="700" letter-spacing="-2" fill="#1f2328">Truong Sy Nam</text>
+<text x="68" y="204" font-family="Segoe UI,-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" font-size="32" fill="#59636e">Full-stack developer, web apps and Telegram bots</text>
+</svg>
